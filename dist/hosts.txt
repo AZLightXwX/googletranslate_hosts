@@ -1,9 +1,9 @@
 # GT hosts subscription for BindHosts
-# Generated at: 2026-11-29 07:37:18 UTC
+# Generated at: 2026-11-29 20:39:17 UTC
 # Source: https://github.com/1153683020/googletranslate_hosts/actions
 #
 # The first reachable IP for each domain is placed first.
-142.250.217.110 translate.google.com
-142.250.217.106 translate.googleapis.com
+108.177.98.100 translate.google.com
+142.250.73.74 translate.googleapis.com
 172.217.112.4 translate-pa.googleapis.com
-142.250.217.106 translation.googleapis.com
+142.250.69.170 translation.googleapis.com
