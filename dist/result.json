@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T07:42:59.123475+00:00",
+  "generated_at": "2026-12-06T20:38:00.311520+00:00",
   "probe_results": [
     {
       "provider": "globalping",
-      "measurement_id": "2v6yMNa4kmEcWMPb000121dNf",
-      "ip": "142.251.157.119",
+      "measurement_id": "2q96bCBN67Mnz2atF00121daA",
+      "ip": "142.251.151.119",
       "port": 443,
       "ok": false,
       "latency_ms": 999999.0,
@@ -12,8 +12,8 @@
       "location": {
         "country": "CN",
         "city": "Beijing",
-        "asn": 137718,
-        "network": "Beijing Volcano Engine Technology"
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
       },
       "stats": {
         "min": null,
@@ -27,17 +27,17 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2P9Fv5ILz1L5SZW5C00121dNf",
-      "ip": "142.251.155.119",
+      "measurement_id": "2W2BHkkpzMN1bvwGB00121daA",
+      "ip": "142.251.150.119",
       "port": 443,
       "ok": false,
       "latency_ms": 999999.0,
       "error": "",
       "location": {
         "country": "CN",
-        "city": "Chengdu",
-        "asn": 37963,
-        "network": "Hangzhou Alibaba Advertising"
+        "city": "Beijing",
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
       },
       "stats": {
         "min": null,
@@ -51,7 +51,7 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2YHOUkrAg2EgMxTzl00121dNf",
+      "measurement_id": "2eJvw3Md9XOkXDTMr00121daA",
       "ip": "142.251.154.119",
       "port": 443,
       "ok": false,
@@ -75,7 +75,7 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2cVDgt9Zqp86hl0oy00121dNf",
+      "measurement_id": "2lpEA25toScL1GmQ900121daA",
       "ip": "142.251.153.119",
       "port": 443,
       "ok": false,
@@ -84,8 +84,8 @@
       "location": {
         "country": "CN",
         "city": "Beijing",
-        "asn": 137718,
-        "network": "Beijing Volcano Engine Technology"
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
       },
       "stats": {
         "min": null,
@@ -99,7 +99,31 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2Ds4ELishJ8LmNgbe00121dNf",
+      "measurement_id": "2ayrJYflKrXEBzEi600121daA",
+      "ip": "142.250.177.74",
+      "port": 443,
+      "ok": false,
+      "latency_ms": 999999.0,
+      "error": "",
+      "location": {
+        "country": "CN",
+        "city": "Beijing",
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
+      },
+      "stats": {
+        "min": null,
+        "max": null,
+        "avg": null,
+        "total": 3,
+        "loss": 100,
+        "rcv": 0,
+        "drop": 3
+      }
+    },
+    {
+      "provider": "globalping",
+      "measurement_id": "25N2DIZYG9MpLYEOB00121daA",
       "ip": "142.251.152.119",
       "port": 443,
       "ok": false,
@@ -108,8 +132,8 @@
       "location": {
         "country": "CN",
         "city": "Beijing",
-        "asn": 137718,
-        "network": "Beijing Volcano Engine Technology"
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
       },
       "stats": {
         "min": null,
@@ -123,7 +147,31 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2SalKUu6RRUMlkHi700121dNf",
+      "measurement_id": "214bUz7Zy4CNvwMpF00121daA",
+      "ip": "142.251.155.119",
+      "port": 443,
+      "ok": false,
+      "latency_ms": 999999.0,
+      "error": "",
+      "location": {
+        "country": "CN",
+        "city": "Beijing",
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
+      },
+      "stats": {
+        "min": null,
+        "max": null,
+        "avg": null,
+        "total": 3,
+        "loss": 100,
+        "rcv": 0,
+        "drop": 3
+      }
+    },
+    {
+      "provider": "globalping",
+      "measurement_id": "2wgUTbILjxhT2G9cq00121daA",
       "ip": "142.251.156.119",
       "port": 443,
       "ok": false,
@@ -147,32 +195,32 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2HPKJiMgjxLgCyqFC00121dNf",
-      "ip": "142.251.150.119",
+      "measurement_id": "2H73XS9xhaTfXY2f700121daA",
+      "ip": "142.251.34.234",
       "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
+      "ok": true,
+      "latency_ms": 199.7,
       "error": "",
       "location": {
         "country": "CN",
-        "city": "Shanghai",
-        "asn": 17621,
-        "network": "China Unicom Shanghai network"
+        "city": "Beijing",
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
       },
       "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
+        "min": 198.2,
+        "max": 202.4,
+        "avg": 199.7,
         "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
+        "loss": 0,
+        "rcv": 3,
+        "drop": 0
       }
     },
     {
       "provider": "globalping",
-      "measurement_id": "2HmFLpjZmV53Upa3n00121dNf",
-      "ip": "142.251.151.119",
+      "measurement_id": "2zh1F7CM2e6DeVlDp00121daA",
+      "ip": "142.251.157.119",
       "port": 443,
       "ok": false,
       "latency_ms": 999999.0,
@@ -180,8 +228,8 @@
       "location": {
         "country": "CN",
         "city": "Beijing",
-        "asn": 137718,
-        "network": "Beijing Volcano Engine Technology"
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
       },
       "stats": {
         "min": null,
@@ -195,80 +243,8 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "23etTLRrNz1gxj9jM00121dNf",
-      "ip": "142.251.16.95",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
-        "city": "Shanghai",
-        "asn": 17621,
-        "network": "China Unicom Shanghai network"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2x4uGgxcTtE9soDJ000121dNf",
-      "ip": "142.251.163.100",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
-        "city": "Chengdu",
-        "asn": 37963,
-        "network": "Hangzhou Alibaba Advertising"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2LN1fbJQgZUtCfW2F00121dNf",
-      "ip": "142.251.163.101",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
-        "city": "Shanghai",
-        "asn": 17621,
-        "network": "China Unicom Shanghai network"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2ysRCDbHkdNpRbiAt00121dNf",
-      "ip": "142.251.163.138",
+      "measurement_id": "2vH2FNN0qwcsxIKlW00121daA",
+      "ip": "142.251.210.206",
       "port": 443,
       "ok": false,
       "latency_ms": 999999.0,
@@ -276,8 +252,8 @@
       "location": {
         "country": "CN",
         "city": "Beijing",
-        "asn": 137718,
-        "network": "Beijing Volcano Engine Technology"
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
       },
       "stats": {
         "min": null,
@@ -291,56 +267,8 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2t7i2xfsbeHHOnd0o00121dNf",
-      "ip": "142.251.163.113",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
-        "city": "Chengdu",
-        "asn": 37963,
-        "network": "Hangzhou Alibaba Advertising"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2MWxvJJ4pNuqhOPr500121dNf",
-      "ip": "142.251.163.102",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
-        "city": "Shanghai",
-        "asn": 17621,
-        "network": "China Unicom Shanghai network"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2TT4TPtYyvyz0o08k00121dNf",
-      "ip": "142.251.163.139",
+      "measurement_id": "21OwHMEjIiQw0DXHD00121daA",
+      "ip": "142.251.210.106",
       "port": 443,
       "ok": false,
       "latency_ms": 999999.0,
@@ -348,8 +276,8 @@
       "location": {
         "country": "CN",
         "city": "Beijing",
-        "asn": 137718,
-        "network": "Beijing Volcano Engine Technology"
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
       },
       "stats": {
         "min": null,
@@ -363,56 +291,8 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "29EfJOypqhLrlVSYG00121dNf",
-      "ip": "142.251.163.95",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
-        "city": "Chengdu",
-        "asn": 37963,
-        "network": "Hangzhou Alibaba Advertising"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2k4wNAfTobm9jghIv00121dNf",
-      "ip": "142.251.167.95",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
-        "city": "Shanghai",
-        "asn": 17621,
-        "network": "China Unicom Shanghai network"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2VNwwroPESSVAe7Wd00121dNf",
-      "ip": "142.251.179.100",
+      "measurement_id": "2SAEtY1LUzEPgQ5Ag00121daA",
+      "ip": "142.251.210.202",
       "port": 443,
       "ok": false,
       "latency_ms": 999999.0,
@@ -420,8 +300,8 @@
       "location": {
         "country": "CN",
         "city": "Beijing",
-        "asn": 137718,
-        "network": "Beijing Volcano Engine Technology"
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
       },
       "stats": {
         "min": null,
@@ -435,8 +315,8 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2nhEI2cNZl1XDMmuL00121dNf",
-      "ip": "142.251.179.101",
+      "measurement_id": "2jrmysVaEGlsv7KkF00121daA",
+      "ip": "142.251.210.234",
       "port": 443,
       "ok": false,
       "latency_ms": 999999.0,
@@ -444,8 +324,8 @@
       "location": {
         "country": "CN",
         "city": "Beijing",
-        "asn": 137718,
-        "network": "Beijing Volcano Engine Technology"
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
       },
       "stats": {
         "min": null,
@@ -459,7 +339,31 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "26AwCXduBL27BMcF600121dNf",
+      "measurement_id": "2mdyOi1MXxGGf8DlQ00121daA",
+      "ip": "142.251.4.95",
+      "port": 443,
+      "ok": false,
+      "latency_ms": 999999.0,
+      "error": "",
+      "location": {
+        "country": "CN",
+        "city": "Beijing",
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
+      },
+      "stats": {
+        "min": null,
+        "max": null,
+        "avg": null,
+        "total": 3,
+        "loss": 100,
+        "rcv": 0,
+        "drop": 3
+      }
+    },
+    {
+      "provider": "globalping",
+      "measurement_id": "2z11gFCJ6BX05Gx0Z00121daA",
       "ip": "172.217.112.4",
       "port": 443,
       "ok": false,
@@ -483,32 +387,8 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2wb7B92wFT5AIaPCQ00121dNf",
-      "ip": "142.251.179.113",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
-        "city": "Shanghai",
-        "asn": 17621,
-        "network": "China Unicom Shanghai network"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2FctuVFPfyJTk5r2L00121dNf",
-      "ip": "142.251.179.138",
+      "measurement_id": "2gopQlkJZIXDL41WK00121daA",
+      "ip": "172.217.113.4",
       "port": 443,
       "ok": false,
       "latency_ms": 999999.0,
@@ -531,55 +411,7 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "23GzIBSz88VVZiUGQ00121dNf",
-      "ip": "142.251.179.139",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
-        "city": "Shanghai",
-        "asn": 17621,
-        "network": "China Unicom Shanghai network"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2ulRxn11c1dG5x1Vb00121dNf",
-      "ip": "142.251.179.102",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
-        "city": "Beijing",
-        "asn": 137718,
-        "network": "Beijing Volcano Engine Technology"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2Xe7aG2aCr1HTzupT00121dNf",
+      "measurement_id": "2Qk0hgyzuiWl1M0x200121daA",
       "ip": "172.217.114.4",
       "port": 443,
       "ok": false,
@@ -587,33 +419,9 @@
       "error": "",
       "location": {
         "country": "CN",
-        "city": "Chengdu",
-        "asn": 37963,
-        "network": "Hangzhou Alibaba Advertising"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2Hmk0e2taV58PmAtZ00121dNf",
-      "ip": "172.217.113.4",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
         "city": "Beijing",
-        "asn": 137718,
-        "network": "Beijing Volcano Engine Technology"
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
       },
       "stats": {
         "min": null,
@@ -627,55 +435,7 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2VsZ0XfcndIzgeHzO00121dNf",
-      "ip": "172.217.115.4",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
-        "city": "Chengdu",
-        "asn": 37963,
-        "network": "Hangzhou Alibaba Advertising"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2BVQbWsH6FhTUEKGF00121dNf",
-      "ip": "172.217.116.4",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
-        "city": "Beijing",
-        "asn": 137718,
-        "network": "Beijing Volcano Engine Technology"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2JRbqGu0LluVmMVxP00121dNf",
+      "measurement_id": "2qO625Tfa5H4r3O5r00121daA",
       "ip": "172.217.118.4",
       "port": 443,
       "ok": false,
@@ -683,9 +443,9 @@
       "error": "",
       "location": {
         "country": "CN",
-        "city": "Chengdu",
-        "asn": 37963,
-        "network": "Hangzhou Alibaba Advertising"
+        "city": "Beijing",
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
       },
       "stats": {
         "min": null,
@@ -699,7 +459,31 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2zzEA1Uq9DGWufyDY00121dNf",
+      "measurement_id": "25xU7rVYt8uIzwEfF00121daA",
+      "ip": "172.217.115.4",
+      "port": 443,
+      "ok": false,
+      "latency_ms": 999999.0,
+      "error": "",
+      "location": {
+        "country": "CN",
+        "city": "Beijing",
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
+      },
+      "stats": {
+        "min": null,
+        "max": null,
+        "avg": null,
+        "total": 3,
+        "loss": 100,
+        "rcv": 0,
+        "drop": 3
+      }
+    },
+    {
+      "provider": "globalping",
+      "measurement_id": "2Z2iz6egbcWxkCKxW00121daA",
       "ip": "172.217.117.4",
       "port": 443,
       "ok": false,
@@ -723,7 +507,31 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2o12oPpwD0xqrmIBz00121dNf",
+      "measurement_id": "2ixnjQvLEbK4zmGef00121daA",
+      "ip": "172.217.116.4",
+      "port": 443,
+      "ok": false,
+      "latency_ms": 999999.0,
+      "error": "",
+      "location": {
+        "country": "CN",
+        "city": "Beijing",
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
+      },
+      "stats": {
+        "min": null,
+        "max": null,
+        "avg": null,
+        "total": 3,
+        "loss": 100,
+        "rcv": 0,
+        "drop": 3
+      }
+    },
+    {
+      "provider": "globalping",
+      "measurement_id": "2HUUgLNuvhVoTSHEZ00121daA",
       "ip": "172.217.119.4",
       "port": 443,
       "ok": false,
@@ -731,57 +539,9 @@
       "error": "",
       "location": {
         "country": "CN",
-        "city": "Shanghai",
-        "asn": 17621,
-        "network": "China Unicom Shanghai network"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2GFz13OtuknQeeLkh00121dNf",
-      "ip": "172.253.63.95",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
-        "city": "Chengdu",
-        "asn": 37963,
-        "network": "Hangzhou Alibaba Advertising"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2KxefnjVSM99TaaUf00121dNg",
-      "ip": "173.194.45.101",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
         "city": "Beijing",
-        "asn": 137718,
-        "network": "Beijing Volcano Engine Technology"
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
       },
       "stats": {
         "min": null,
@@ -795,32 +555,8 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2whj4VNxhbtn0fLTV00121dNg",
-      "ip": "173.194.45.100",
-      "port": 443,
-      "ok": false,
-      "latency_ms": 999999.0,
-      "error": "",
-      "location": {
-        "country": "CN",
-        "city": "Shanghai",
-        "asn": 17621,
-        "network": "China Unicom Shanghai network"
-      },
-      "stats": {
-        "min": null,
-        "max": null,
-        "avg": null,
-        "total": 3,
-        "loss": 100,
-        "rcv": 0,
-        "drop": 3
-      }
-    },
-    {
-      "provider": "globalping",
-      "measurement_id": "2b1Vdn5cmvY8UR8oe00121dNg",
-      "ip": "173.194.45.113",
+      "measurement_id": "2xKa5D4XqiZemRCqY00121daA",
+      "ip": "172.217.71.100",
       "port": 443,
       "ok": false,
       "latency_ms": 999999.0,
@@ -843,8 +579,8 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2G0jhDG9HWt1Tj4sg00121dNg",
-      "ip": "173.194.45.102",
+      "measurement_id": "28IFfooxzt9onest200121daA",
+      "ip": "172.217.71.101",
       "port": 443,
       "ok": false,
       "latency_ms": 999999.0,
@@ -867,8 +603,8 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "29zpiwJGj1trt7FND00121dNg",
-      "ip": "173.194.45.138",
+      "measurement_id": "2TbGNimmCL4iUF4wg00121daA",
+      "ip": "172.217.71.113",
       "port": 443,
       "ok": false,
       "latency_ms": 999999.0,
@@ -891,8 +627,8 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2gFcm9uTHQixH8ehG00121dNg",
-      "ip": "173.194.45.139",
+      "measurement_id": "28DrqMkVzcuOOIQ0p00121daA",
+      "ip": "172.217.71.102",
       "port": 443,
       "ok": false,
       "latency_ms": 999999.0,
@@ -915,8 +651,80 @@
     },
     {
       "provider": "globalping",
-      "measurement_id": "2bLzBBTMvBTtib8SD00121dNg",
-      "ip": "74.125.199.95",
+      "measurement_id": "2OdPRV0QqkiCjdLkO00121daA",
+      "ip": "172.217.71.95",
+      "port": 443,
+      "ok": false,
+      "latency_ms": 999999.0,
+      "error": "",
+      "location": {
+        "country": "CN",
+        "city": "Beijing",
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
+      },
+      "stats": {
+        "min": null,
+        "max": null,
+        "avg": null,
+        "total": 3,
+        "loss": 100,
+        "rcv": 0,
+        "drop": 3
+      }
+    },
+    {
+      "provider": "globalping",
+      "measurement_id": "2QkCZd1sj2FwdnVzY00121daA",
+      "ip": "172.217.71.138",
+      "port": 443,
+      "ok": false,
+      "latency_ms": 999999.0,
+      "error": "",
+      "location": {
+        "country": "CN",
+        "city": "Beijing",
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
+      },
+      "stats": {
+        "min": null,
+        "max": null,
+        "avg": null,
+        "total": 3,
+        "loss": 100,
+        "rcv": 0,
+        "drop": 3
+      }
+    },
+    {
+      "provider": "globalping",
+      "measurement_id": "2UsZlqwa5gqFfJMsY00121daA",
+      "ip": "172.217.77.95",
+      "port": 443,
+      "ok": false,
+      "latency_ms": 999999.0,
+      "error": "",
+      "location": {
+        "country": "CN",
+        "city": "Beijing",
+        "asn": 45090,
+        "network": "Shenzhen Tencent Computer Systems Company"
+      },
+      "stats": {
+        "min": null,
+        "max": null,
+        "avg": null,
+        "total": 3,
+        "loss": 100,
+        "rcv": 0,
+        "drop": 3
+      }
+    },
+    {
+      "provider": "globalping",
+      "measurement_id": "2XXV1Srkx5zzXN6Hs00121daA",
+      "ip": "172.217.71.139",
       "port": 443,
       "ok": false,
       "latency_ms": 999999.0,
@@ -949,24 +757,13 @@
         "142.251.155.119",
         "142.251.156.119",
         "142.251.157.119",
-        "142.251.163.100",
-        "142.251.163.101",
-        "142.251.163.102",
-        "142.251.163.113",
-        "142.251.163.138",
-        "142.251.163.139",
-        "142.251.179.100",
-        "142.251.179.101",
-        "142.251.179.102",
-        "142.251.179.113",
-        "142.251.179.138",
-        "142.251.179.139",
-        "173.194.45.100",
-        "173.194.45.101",
-        "173.194.45.102",
-        "173.194.45.113",
-        "173.194.45.138",
-        "173.194.45.139"
+        "142.251.210.206",
+        "172.217.71.100",
+        "172.217.71.101",
+        "172.217.71.102",
+        "172.217.71.113",
+        "172.217.71.138",
+        "172.217.71.139"
       ],
       "picked": [
         "142.251.150.119"
@@ -976,7 +773,7 @@
           "ip": "142.251.150.119",
           "port": 443,
           "ok": true,
-          "latency_ms": 18.538309999996727,
+          "latency_ms": 28.110515999998142,
           "error": "",
           "tls": true
         }
@@ -984,20 +781,20 @@
     },
     "translate.googleapis.com": {
       "candidates": [
-        "142.251.16.95",
-        "142.251.163.95",
-        "142.251.167.95",
-        "74.125.199.95"
+        "142.250.177.74",
+        "142.251.210.106",
+        "142.251.34.234",
+        "142.251.4.95"
       ],
       "picked": [
-        "142.251.16.95"
+        "142.251.34.234"
       ],
       "tls_results": [
         {
-          "ip": "142.251.16.95",
+          "ip": "142.251.34.234",
           "port": 443,
           "ok": true,
-          "latency_ms": 17.94276399999717,
+          "latency_ms": 31.862774000003924,
           "error": "",
           "tls": true
         }
@@ -1022,7 +819,7 @@
           "ip": "172.217.112.4",
           "port": 443,
           "ok": true,
-          "latency_ms": 18.01971700000138,
+          "latency_ms": 49.191680000006954,
           "error": "",
           "tls": true
         }
@@ -1030,18 +827,20 @@
     },
     "translation.googleapis.com": {
       "candidates": [
-        "142.251.163.95",
-        "172.253.63.95"
+        "142.251.210.202",
+        "142.251.210.234",
+        "172.217.71.95",
+        "172.217.77.95"
       ],
       "picked": [
-        "142.251.163.95"
+        "142.251.210.202"
       ],
       "tls_results": [
         {
-          "ip": "142.251.163.95",
+          "ip": "142.251.210.202",
           "port": 443,
           "ok": true,
-          "latency_ms": 17.868814999999927,
+          "latency_ms": 20.095620999995845,
           "error": "",
           "tls": true
         }
